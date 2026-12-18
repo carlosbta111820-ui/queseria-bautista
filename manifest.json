@@ -1,0 +1,19 @@
+{
+  "name": "Quesería Bautista — Quesos y Cosas",
+  "short_name": "Quesería",
+  "description": "Punto de venta, clientes, pedidos y cobranza con soporte offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf7f2",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
